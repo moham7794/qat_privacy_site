@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qat Agency Accounting — Official App Page &amp; Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --primary: #0f766e;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; opacity: 0.92; }
+    main {
+      max-width: 860px;
+      margin: 28px auto;
+      padding: 0 16px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 { color: var(--primary); margin-top: 0; }
+    h3 { margin-bottom: 6px; }
+    ul { padding-left: 20px; }
+    .rtl {
+      direction: rtl;
+      text-align: right;
+    }
+    .rtl ul { padding-left: 0; padding-right: 20px; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 16px;
+    }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Qat Agency Accounting (وكالة القات)</h1>
+    <p>Offline-First Accounting, Inventory &amp; Backup Management Application</p>
+  </header>
+
+  <main>
+    <section class="card" id="about">
+      <h2>About the Application</h2>
+      <p>
+        <strong>Qat Agency Accounting</strong> is an offline-first business accounting and inventory
+        management application for Android. All accounting records, invoices, customer and supplier
+        ledgers, and financial reports are stored locally on the user's device in an SQLite database.
+      </p>
+    </section>
+
+    <section class="card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><em>Last updated: December 2026</em></p>
+
+      <h3>1. Data Stored Locally</h3>
+      <p>
+        All accounting, customer, supplier, and inventory data entered into the application is stored
+        strictly on the user's own device. We do not operate a central server that reads or stores your
+        accounting records.
+      </p>
+
+      <h3>2. Google Sign-In &amp; Google Drive API Usage</h3>
+      <p>
+        If the user chooses to enable cloud backup to their personal Google Drive, the application
+        requests access to:
+      </p>
+      <ul>
+        <li><strong>Google Account basic profile (email):</strong> Used solely to display which Google account is connected for backups.</li>
+        <li><strong>Google Drive (<code>https://www.googleapis.com/auth/drive.file</code>):</strong> Used strictly to create a dedicated <code>QatAgency_Backups</code> folder in the user's own Google Drive, upload database backup files created by the user, list those backup files inside the app, and download them when the user chooses to restore a backup.</li>
+      </ul>
+      <p>
+        The application cannot access, read, modify, or delete any other files in your Google Drive.
+        Qat Agency Accounting's use and transfer of information received from Google APIs adheres to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">
+          Google API Services User Data Policy
+        </a>, including the Limited Use requirements.
+      </p>
+
+      <h3>3. Data Sharing &amp; Retention</h3>
+      <p>
+        We do not sell, rent, or share user data or Google user data with any third parties or advertisers.
+        Users can disconnect their Google account or delete backup files from their Google Drive at any time.
+      </p>
+
+      <h3>4. License &amp; Security Metadata</h3>
+      <p>
+        For software licensing verification, the application stores a hashed license identifier and a
+        randomly generated device identifier in Firebase Firestore solely to prevent unauthorized copying
+        and to support license transfers between devices.
+      </p>
+
+      <h3>5. Contact</h3>
+      <p>
+        For any privacy questions or support requests, contact us at:
+        <a href="mailto:m4tqr1@gmail.com">m4tqr1@gmail.com</a>
+      </p>
+    </section>
+
+    <section class="card" id="terms">
+      <h2>Terms of Service</h2>
+      <p>
+        Qat Agency Accounting is licensed per device according to the terms agreed with the software
+        provider. Users are responsible for maintaining regular backups of their local accounting data.
+      </p>
+    </section>
+
+    <section class="card rtl" id="privacy-ar">
+      <h2>سياسة الخصوصية (بالعربية)</h2>
+      <p>
+        يحفظ تطبيق <strong>وكالة القات المحاسبي</strong> جميع السجلات المحاسبية محلياً على جهاز المستخدم فقط.
+        عند اختيار المستخدم ربط حساب <strong>Google Drive</strong>، تُستخدم الصلاحية المحدودة
+        (<code>drive.file</code>) فقط لإنشاء مجلد <code>QatAgency_Backups</code> ورفع واستعادة النسخ
+        الاحتياطية الخاصة بالمستخدم، ولا يطّلع التطبيق على أي ملفات أخرى ولا يشارك أي بيانات مع أطراف ثالثة.
+      </p>
+      <p>للتواصل والدعم: <a href="mailto:m4tqr1@gmail.com">m4tqr1@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Qat Agency Accounting. All rights reserved.
+  </footer>
+</body>
+</html>
